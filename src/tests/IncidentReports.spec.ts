@@ -61,7 +61,7 @@ test.describe("IncidentReports", async () => {
 
   test(
     `${data2.Description}`,
-    { tag: ["@regression", "@sanity","@smoke"] },
+    { tag: ["@regression", "@sanity"] },
     async ({ allure }) => {
       await allure.attachDetails(data2.Description);
       await allure.addEpic("IncidentReports");

@@ -16,7 +16,7 @@
     "regression:test:ui": "playwright test --project=regression --ui"
   },
   "keywords": [],
-  "author": "Vishal Bhut",
+  "author": "Utsav Pandya",
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "1.60.0",
